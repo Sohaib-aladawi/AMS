@@ -1,13 +1,13 @@
-<img width="100%" alt="Advisee Management System" src="https://capsule-render.vercel.app/api?type=waving&color=0:7f1d1d,50:dc2626,100:f97316&height=200&section=header&text=Advisee%20Management%20System&fontSize=46&fontColor=ffffff&fontAlignY=35&desc=Pre-advising%20made%20simple%20for%20university%20advisors&descSize=18&descAlignY=55&animation=fadeIn" />
+<img width="100%" alt="Advisee Management System" src="https://capsule-render.vercel.app/api?type=waving&color=0:7f1d1d,50:dc2626,100:f97316&height=200&section=header&text=Advisee%20Management%20System&fontSize=46&fontColor=ffffff&fontAlignY=35&desc=Pre-advising%20made%20simple%20for%20university%20advisors&descSize=18&descAlignY=55" />
 
 <div align="center">
-
-<img src="public/images/logo.png" width="110" alt="AMS logo" />
-
+<p><img src="public/images/logo.png" width="110" alt="AMS logo" /></p>
+<p>
 <img alt="Laravel" src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" />
 <img alt="PHP" src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
 <img alt="MySQL" src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
 <img alt="Bootstrap" src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" />
+</p>
 
 <p><i>A web app that helps university advisors pre-advise their students before registration.</i></p>
 
